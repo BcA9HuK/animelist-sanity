@@ -172,7 +172,7 @@ function renderMangaPage(manga) {
     <div class="info">
       <div class="top-actions">
         <a class="back back-in-actions" href="manga.html">← Назад</a>
-        ${manga.id_shiki && !manga.id.startsWith('custom') ? `<a class="link" href="https://shiki.one/mangas/${manga.id_shiki}" target="_blank" rel="noopener">Открыть на Shikimori</a>` : ""}
+        ${manga.id_shiki && !manga.id.startsWith('custom') ? `<a class="link" href="https://shikimori.io/mangas/${manga.id_shiki}" target="_blank" rel="noopener">Открыть на Shikimori</a>` : ""}
         ${manga.anime_adaptation ? `<a class="link" href="../anime/anime.html?id=${manga.anime_adaptation}" target="_blank" rel="noopener">Аниме‑адаптация</a>` : ""}
       </div>
 
